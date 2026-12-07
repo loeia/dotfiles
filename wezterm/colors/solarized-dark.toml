@@ -1,0 +1,17 @@
+# Theme: iTerm2 Solarized Dark (WezTerm)
+# Preview & customize online: https://tintdex.afengim.com/schemes/iterm2-solarized-dark?format=wezterm
+
+[colors]
+foreground = "#839496"
+background = "#002b36"
+cursor_bg = "#839496"
+cursor_border = "#839496"
+cursor_fg = "#073642"
+selection_bg = "#073642"
+selection_fg = "#93a1a1"
+ansi = ["#073642", "#dc322f", "#859900", "#b58900", "#268bd2", "#d33682", "#2aa198", "#eee8d5"]
+brights = ["#002b36", "#cb4b16", "#586e75", "#657b83", "#839496", "#6c71c4", "#93a1a1", "#fdf6e3"]
+
+[metadata]
+name = "iTerm2 Solarized Dark"
+origin_url = "https://tintdex.afengim.com/schemes/iterm2-solarized-dark"

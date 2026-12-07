@@ -1,0 +1,75 @@
+# WezTerm port of Ghostty's "Solarized Dark - Vivid"
+# (~/.config/ghostty/themes/Solarized Dark - Vivid)
+#
+# Same HSLuv lightness boost (L' = L + (100 - L) * 0.3) of "Solarized Dark -
+# Patched" as solarized-osaka.nvim's `vivid` style, so WezTerm, Ghostty and
+# Neovim all share one palette. Surfaces (0, background, cursor-text,
+# selection-background) keep their original darkness.
+#
+# Deviation from the Ghostty file: `brights` here are the ansi colors boosted by
+# another +10% HSLuv lightness (computed with solarized-osaka's util.brighten)
+# instead of the original Solarized bright palette. Reason: WezTerm renders bold
+# text with the bright color (Ghostty doesn't, it defaults to
+# bold-is-bright=false), and Solarized's bright palette is desaturated
+# (#708284 etc), so bold `ls` output would turn gray. Keep hue, just brighter.
+
+[colors]
+foreground = "#91a8aa"
+background = "#031219"
+
+cursor_bg = "#91a8aa"
+cursor_border = "#91a8aa"
+cursor_fg = "#002831"
+
+selection_bg = "#002831"
+selection_fg = "#9fb2b2"
+
+compose_cursor = "#d49a0a"
+
+ansi = [
+  "#002831", # black
+  "#f86265", # red
+  "#94b109", # green
+  "#d49a0a", # yellow
+  "#529ef9", # blue
+  "#f8579a", # magenta
+  "#32b9aa", # cyan
+  "#f0ebdc", # white
+]
+brights = [
+  "#6e8b95", # bright black
+  "#ff7174", # bright red    (ansi 1 +10% L)
+  "#9cba0a", # bright green  (ansi 2 +10% L)
+  "#dfa20b", # bright yellow (ansi 3 +10% L)
+  "#64a7ff", # bright blue   (ansi 4 +10% L)
+  "#ff68a4", # bright magenta(ansi 5 +10% L)
+  "#35c2b3", # bright cyan   (ansi 6 +10% L)
+  "#fdf7e7", # bright white
+]
+
+[colors.tab_bar]
+background = "#031219"
+inactive_tab_edge = "#002831"
+
+[colors.tab_bar.active_tab]
+bg_color = "#002831"
+fg_color = "#91a8aa"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#031219"
+fg_color = "#6e8b95"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "#002831"
+fg_color = "#91a8aa"
+
+[colors.tab_bar.new_tab]
+bg_color = "#031219"
+fg_color = "#f0ebdc"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "#002831"
+fg_color = "#fdf7e7"
+
+[metadata]
+name = "Solarized Dark - Vivid"
