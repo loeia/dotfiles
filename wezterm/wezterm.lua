@@ -35,10 +35,6 @@ config.window_padding = {
 -- config.window_background_opacity = 0.8
 -- config.macos_window_background_blur = 20
 
--- Match Ghostty: cursor-style = block, cursor-style-blink = false
-config.default_cursor_style = "SteadyBlock"
-config.cursor_blink_rate = 0
-
 config.keys = {
   {
     key = "d",

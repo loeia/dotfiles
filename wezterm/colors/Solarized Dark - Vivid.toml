@@ -1,18 +1,3 @@
-# WezTerm port of Ghostty's "Solarized Dark - Vivid"
-# (~/.config/ghostty/themes/Solarized Dark - Vivid)
-#
-# Same HSLuv lightness boost (L' = L + (100 - L) * 0.3) of "Solarized Dark -
-# Patched" as solarized-osaka.nvim's `vivid` style, so WezTerm, Ghostty and
-# Neovim all share one palette. Surfaces (0, background, cursor-text,
-# selection-background) keep their original darkness.
-#
-# Deviation from the Ghostty file: `brights` here are the ansi colors boosted by
-# another +10% HSLuv lightness (computed with solarized-osaka's util.brighten)
-# instead of the original Solarized bright palette. Reason: WezTerm renders bold
-# text with the bright color (Ghostty doesn't, it defaults to
-# bold-is-bright=false), and Solarized's bright palette is desaturated
-# (#708284 etc), so bold `ls` output would turn gray. Keep hue, just brighter.
-
 [colors]
 foreground = "#91a8aa"
 background = "#031219"
