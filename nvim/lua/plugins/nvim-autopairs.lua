@@ -1,8 +1,7 @@
 return {
-  name = "nvim-autopairs",
-  url = "windwp/nvim-autopairs",
-  event = "InsertEnter",
-  config = function()
-    require("nvim-autopairs").setup {}
-  end,
+    name = "nvim-autopairs",
+    src = "https://github.com/windwp/nvim-autopairs",
+    config = function()
+        require("nvim-autopairs").setup({})
+    end,
 }

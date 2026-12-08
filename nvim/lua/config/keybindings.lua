@@ -35,12 +35,12 @@ map("n", "<leader>cd", "<cmd>CodeDiff<CR>", opts)
 
 -- Diagnostics
 for _, lhs in ipairs({ "]g", "g]" }) do
-  map("n", lhs, function()
-    vim.diagnostic.jump { count = 1, float = true }
-  end, { desc = "next diagnostic" })
+    map("n", lhs, function()
+        vim.diagnostic.jump({ count = 1, float = true })
+    end, { desc = "next diagnostic" })
 end
 for _, lhs in ipairs({ "[g", "g[" }) do
-  map("n", lhs, function()
-    vim.diagnostic.jump { count = -1, float = true }
-  end, { desc = "previous diagnostic" })
+    map("n", lhs, function()
+        vim.diagnostic.jump({ count = -1, float = true })
+    end, { desc = "previous diagnostic" })
 end

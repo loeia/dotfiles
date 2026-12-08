@@ -13,7 +13,7 @@
 
 ### Requirements
 
-- Neovim >= **0.11** (plugins are managed with the built-in package system)
+- Neovim >= **0.12** (plugins are managed with the built-in `vim.pack`)
 - Git
 - [tree-sitter CLI](https://github.com/tree-sitter/tree-sitter) and a **C** compiler for `nvim-treesitter`
 - for the Telescope picker:
